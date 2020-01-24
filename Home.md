@@ -6,7 +6,7 @@
 - Current Line
 - Selection
 - Foreground
-- Comment (Gtay)
+- Comment (Gray)
 
 Basically, there are background color, foreground color and comment color (foreground, less noticeable). Also, as background color, have selection color. There may not have a current line color.
 
