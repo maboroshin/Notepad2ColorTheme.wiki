@@ -43,3 +43,7 @@ I do not know this is the best (incomplete theory). Adjust if there are too many
 6. Purple/Violet - Core keyword(bold)
 
 7. Blue/Pink(Magenta) - Other Important (e.g. Label, Package)
+
+# Notes
+
+Magic blue : `#0089DB` (decimal : 0, 139, 219). Magic blue is visible on dark/light.
