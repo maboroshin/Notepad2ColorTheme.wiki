@@ -25,7 +25,7 @@ Color themes has prism colors. It is 7-8 colors.
 4. Yellow
 5. Green
 6. Aqua/Cyan
-7. Blue (Optional)
+7. Blue (Optional, below)
 8. Purple/Violet
 
 ### Missing color
