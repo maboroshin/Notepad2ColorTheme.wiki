@@ -1,5 +1,7 @@
 # Color theme basics
 
+The UI should use the basic colors and the seven rainbow colors. This is because many color themes do so. Background color, text color (foreground), selection color, comment color. Added to these are seven rainbow colors.
+
 **Basic colors** - Color themes has basic colors. It is 4-5 colors.
 
 - Background
