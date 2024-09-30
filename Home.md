@@ -6,15 +6,17 @@ Background color, text color (foreground), selection color, comment color. Added
 
 **Basic colors** - Color themes has basic colors. It is 4-5 colors.
 
-- Background
-- Current Line (Current line and selection may not be separated)
-- Selection (Same)
+- Background : Normal Background
+- Current Line : Background (Current line and selection may not be separated)
+- Selection : Background (Same)
 - Foreground
-- Comment (Gray)
+- Comment (Gray) : Foreground
 
 Basically, there are background color, foreground color and comment color (foreground, less noticeable). Also, as background color, have selection color. There may not have a current line color.
 
 But selection color is too dark (too light) .current line color is the best as second background color.
+
+If the colors are too close together, monitors with fewer colors will render them as the same color. Please make it easy to distinguish. Background color, current line and selected color.
 
 **Prism colors** - 
 Color themes has prism colors. It is 7-8 colors.
