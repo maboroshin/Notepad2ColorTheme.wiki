@@ -1,12 +1,14 @@
 # Color theme basics
 
-The UI should use the basic colors and the seven rainbow colors. This is because many color themes do so. Background color, text color (foreground), selection color, comment color. Added to these are seven rainbow colors.
+The UI should use the basic colors and the seven rainbow colors. This is because many color themes do so. By following this principle, your app can easily apply a myriad of color themes.
+
+Background color, text color (foreground), selection color, comment color. Added to these are seven rainbow colors.
 
 **Basic colors** - Color themes has basic colors. It is 4-5 colors.
 
 - Background
-- Current Line
-- Selection
+- Current Line (Current line and selection may not be separated)
+- Selection (Same)
 - Foreground
 - Comment (Gray)
 
@@ -31,7 +33,7 @@ Color themes has prism colors. It is 7-8 colors.
 - Dracula :Blue
 - Tomorrow, gruvbox, ayu : Pink
 
-The color theme should have eight colors. Some themes are in seven colors. The missing colors are blue or pink. And missing parts should be blue or pink.
+Some color themes have 8 rainbow colors. Some themes are in seven colors. The missing colors are blue or pink. And missing parts should be blue or pink.
 Assign colors automatically. When there is no blue, pink will be assigned. Or the reverse. Blue and pink are very different. Think it's a problem.
 
 ### Color choice
