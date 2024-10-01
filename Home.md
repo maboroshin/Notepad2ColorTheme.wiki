@@ -18,6 +18,8 @@ If selection color is too dark (too light), current line color is the best as se
 
 If the colors are too close together, monitors with fewer colors will render them as the same color. Please make it easy to distinguish. Background color, current line and selected color.
 
+The selection color may create its own color. The color should be slightly yellowish. The effect is that the text or background is glowing.
+
 **Prism colors** - 
 Color themes has prism colors. It is 7-8 colors.
 
